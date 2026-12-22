@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# reactbits
+/src/skills/
+/src/themes/*/skills/
+/src/components/react-bits/
+/src/themes/*/components/blocks/
+/src/themes/*/components/react-bits/
